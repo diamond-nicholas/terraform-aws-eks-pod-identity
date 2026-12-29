@@ -89,6 +89,7 @@ module "aws_gateway_controller_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -115,6 +116,7 @@ module "cert_manager_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -140,6 +142,7 @@ module "aws_cloudwatch_observability_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -166,6 +169,7 @@ module "cluster_autoscaler_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -192,6 +196,7 @@ module "aws_ebs_csi_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -217,6 +222,7 @@ module "aws_efs_csi_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -243,6 +249,7 @@ module "external_dns_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -272,6 +279,7 @@ module "external_secrets_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -298,6 +306,7 @@ module "aws_fsx_lustre_csi_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -323,6 +332,7 @@ module "aws_lb_controller_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -349,6 +359,7 @@ module "aws_lb_controller_with_global_accelerator_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -375,6 +386,7 @@ module "aws_lb_controller_targetgroup_binding_only_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -400,6 +412,7 @@ module "aws_appmesh_controller_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -425,6 +438,7 @@ module "aws_appmesh_envoy_proxy_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -451,6 +465,7 @@ module "amazon_managed_service_prometheus_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -478,6 +493,7 @@ module "mountpoint_s3_csi_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -504,6 +520,7 @@ module "aws_node_termination_handler_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -530,6 +547,7 @@ module "aws_privateca_issuer_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -555,6 +573,7 @@ module "pganalyze_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -583,6 +602,7 @@ module "velero_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -609,6 +629,7 @@ module "aws_vpc_cni_ipv4_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
@@ -635,6 +656,7 @@ module "aws_vpc_cni_ipv6_pod_identity" {
       cluster_name = module.eks_one.cluster_name
     }
     ex-two = {
+      region       = local.secondary_region
       cluster_name = module.eks_two.cluster_name
     }
   }
